@@ -106,6 +106,15 @@ F.station_names = {
     },
     PIA = "Piaskowiec",
 
+    -- GingerVille LRT
+    SOL = "Solatio",
+    ["G41-GV"] = "GingerVille",
+    SVP = {
+        "Industrial Park",
+        "Indust. Park",
+        "Indust Park",
+    },
+
 
     -- Intercity stations
     eYTP = {
@@ -319,11 +328,13 @@ F.station_interchange = {
     SVE = { "CSL", "SVL", "RXB-SVE", },
     SAG = { "CSL", "SVL", "M27-XSS", },
     eOTH = { "GRH1", "SVL", "S22", },
-    BAJ = { "S21", "LIB-BAJ", "NX" },
+    BAJ = { "S21", "LIB-BAJ", "NX", "GVL1" },
     eEAN = { "S21", "NX" },
     CCB = { "GRH1", "CCP-CCB" },
     SNE = { "S22", "FR-PLL-SNE" },
     MAP = { "S22", "NX" },
+
+    ["G41-GV"] = { "GVL1", "FR-GIV-LIB" },
 
     ["NO-WS"] = { "NO1", "NO2", "SPN-S1", },
 
@@ -342,6 +353,7 @@ F.station_interchange["HR-eCIG"] = F.station_interchange["HR-CIG"]
 F.station_interchange["NO-T"] = F.station_interchange["NO-WS"]
 F.station_interchange["VD-VFT"] = F.station_interchange.VFT
 F.station_interchange["FR-SNE"] = F.station_interchange.SNE
+F.station_interchange["FR-GIV"] = F.station_interchange["G41-GV"]
 
 F.interchange_line_alias = {
     ["SPN-CW"] = "SPN",

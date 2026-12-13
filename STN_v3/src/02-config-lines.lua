@@ -467,6 +467,76 @@ F.stn_v3_lines["SPN-ACW"] = {
     }
 }
 
+-- GingerVille LRT
+
+F.stn_v3_lines["GVL1"] = {
+    rc = "L-GVL1",
+    code = "GVL1",
+    name = {
+        "GingerVille LRT Line 1",
+        "GingerVille LRT 1",
+        "GingerVille 1",
+        "GVL1",
+    },
+    termini = {
+        E = "SVP",
+        W = "G41-GV",
+    },
+
+    stations = {
+        ["G41-GV:1:e1"] = {
+            delay = 15,
+            reverse = true,
+
+            next = "SOL:1:E1",
+            dir = "E",
+
+            on_leave_rc = "B-SOL-T1E K-STN-CLEAR-ROUTE",
+        },
+        ["SOL:1:E1"] = {
+            delay = 10,
+
+            next = "BAJ:3:E1",
+            dir = "E",
+
+            on_leave_rc = "B-BAJ-T3E K-STN-CLEAR-ROUTE",
+        },
+        ["BAJ:3:E1"] = {
+            delay = 10,
+
+            next = "SVP:2:E1",
+            dir = "E",
+
+            on_leave_rc = "B-SVP-T2E K-STN-CLEAR-ROUTE",
+        },
+        ["SVP:2:E1"] = {
+            delay = 15,
+            reverse = true,
+
+            next = "BAJ:4:W1",
+            dir = "W",
+
+            on_leave_rc = "B-BAJ-T4W K-STN-CLEAR-ROUTE",
+        },
+        ["BAJ:4:W1"] = {
+            delay = 10,
+
+            next = "SOL:2:W1",
+            dir = "W",
+
+            on_leave_rc = "B-SOL-T2W K-STN-CLEAR-ROUTE",
+        },
+        ["SOL:2:W1"] = {
+            delay = 10,
+
+            next = "G41-GV:1:e1",
+            dir = "W",
+
+            on_leave_rc = "B-G41-GV-T1e K-STN-CLEAR-ROUTE",
+        },
+    }
+}
+
 --[[
 eGRO-related lines:
 NX: 3 trains, interval 6 minutes, offset 1 minute
