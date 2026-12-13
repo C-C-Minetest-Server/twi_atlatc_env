@@ -494,7 +494,9 @@ F.stn_v3_lines["GVL1"] = {
             on_leave_rc = "B-SOL-T1E K-STN-CLEAR-ROUTE",
         },
         ["SOL:1:E1"] = {
-            delay = 10,
+            delay = 5,
+            depint = "00;00;03;00",
+            depoff = "00;00;00;00",
 
             next = "BAJ:3:E1",
             dir = "E",
@@ -519,7 +521,9 @@ F.stn_v3_lines["GVL1"] = {
             on_leave_rc = "B-BAJ-T4W K-STN-CLEAR-ROUTE",
         },
         ["BAJ:4:W1"] = {
-            delay = 10,
+            delay = 5,
+            depint = "00;00;03;00",
+            depoff = "00;00;00;00",
 
             next = "SOL:2:W1",
             dir = "W",
